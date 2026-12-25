@@ -1,41 +1,33 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-G4PYSBW805"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-G4PYSBW805');
-  </script>
-
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>메가스페이스 회기점 | 프리미엄 여성 전용 풀옵션 원룸</title>
+  <title>레지던스 더누림 청량리역점 | 프리미엄 원룸텔</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@300;400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
 
-  <style>
+
+<style>
     :root {
-      --bg: #FAF7F2;
-      --sub-bg: #F2EAE0;
-      --ink: #2D221D;
-      --muted: #6A584F;
-      --line: #E4D7C5;
-      --brand: #2D221D;
-      --accent: #9E7E5E;
-      --gold: #C7AA86;
-      --dark-panel: #1F1815;
-      --kakao: #FEE500;
+      --bg: #ffffff;
+      --sub-bg: #f7f6f3;
+      --ink: #222222;
+      --muted: #666666;
+      --line: #e6e3dd;
+      --brand: #2c2623;
+      --accent: #b08d57;
+      --gold: #c6a972;
+      --dark-panel: #141414;
+      --kakao: #fee500;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Noto Sans KR", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
       color: var(--ink);
       background: var(--bg);
       line-height: 1.65;
@@ -43,10 +35,9 @@
 
     /* 상단 자매 지점 바 */
     .top-bar {
-      background: #1B1411;
-      color: rgba(250, 247, 242, 0.8);
+      background: #1c1917;
+      color: rgba(255,255,255,0.78);
       font-size: 12px;
-      border-bottom: 1px solid rgba(199, 170, 134, 0.16);
     }
     .top-bar-inner {
       max-width: 1120px;
@@ -58,22 +49,21 @@
       gap: 12px;
       flex-wrap: wrap;
     }
-    .top-bar a { color: #E7D4B9; text-decoration: none; font-weight: 500; }
-    .top-bar a:hover { text-decoration: underline; }
+    .top-bar a { color: #e4cfa9; text-decoration: none; font-weight: 500; }
 
     /* 헤더 & 4개 메뉴 */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: rgba(250, 247, 242, 0.96);
+      background: rgba(255,255,255,0.96);
       border-bottom: 1px solid var(--line);
       backdrop-filter: blur(8px);
     }
     .nav {
       max-width: 1120px;
       margin: 0 auto;
-      padding: 12px 18px;
+      padding: 14px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -83,19 +73,11 @@
       text-decoration: none;
       color: var(--ink);
       display: flex;
-      align-items: center;
-      gap: 10px;
+      flex-direction: column;
       line-height: 1.2;
     }
-    .logo img {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 1px solid var(--gold);
-    }
-    .logo strong { font-size: 17px; letter-spacing: -0.02em; display: block; }
-    .logo span { font-size: 10.5px; color: var(--accent); letter-spacing: 0.14em; display: block; }
+    .logo strong { font-size: 18px; letter-spacing: -0.02em; }
+    .logo span { font-size: 11px; color: var(--accent); letter-spacing: 0.14em; }
 
     .menu { display: flex; gap: 28px; align-items: center; }
     .menu a {
@@ -110,398 +92,291 @@
 
     .nav-btns { display: flex; gap: 8px; }
     .btn-sm {
-      background: transparent;
-      color: var(--brand);
       border: 1px solid var(--line);
-      border-radius: 2px;
-      font-weight: 500;
-      font-size: 12px;
-      padding: 8px 12px;
+      background: #fff;
+      color: var(--ink);
+      padding: 9px 14px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 4px;
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: all 0.2s ease;
     }
-    .btn-sm:hover {
-      background: var(--brand);
-      color: #FAF7F2;
-      border-color: var(--brand);
-    }
+    .btn-sm.call { background: var(--brand); color: #fff; border-color: var(--brand); }
+    .btn-sm.kakao { background: var(--kakao); color: #191919; border-color: var(--kakao); }
 
+    /* 모바일 가로 메뉴 */
     .mobile-menu {
       display: none;
       border-top: 1px solid var(--line);
       overflow-x: auto;
       white-space: nowrap;
       padding: 0 12px;
-      background: var(--bg);
+      background: #fff;
     }
     .mobile-menu a {
       display: inline-block;
-      padding: 10px;
-      font-size: 12px;
+      padding: 10px 14px;
+      font-size: 13px;
       font-weight: 500;
-      color: #5C4940;
+      color: var(--ink);
       text-decoration: none;
     }
 
-    /* 히어로 (2장 크로스페이드 + 줌 + 오버레이) */
-    .hero {
-      position: relative;
-      min-height: 78vh;
+/* 프리미엄 히어로 배경 (2장 크로스페이드 + 줌 + 오버레이) */
+.hero {
+  position: relative;
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #f6f3ed;
+  padding: 96px 20px;
+  text-align: center;
+  overflow: hidden;
+  background: #141414;
+}
+
+/* 배경 이미지 레이어 */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.02);
+  filter: saturate(0.95) contrast(1.03) brightness(0.95);
+  animation: heroSlide 16s infinite ease-in-out;
+  z-index: 0;
+}
+.hero-bg.bg-1 {
+  background-image: url('./images/hero-room.jpg');
+  animation-delay: 0s;
+}
+.hero-bg.bg-2 {
+  background-image: url('./images/hero-hall.png');
+  animation-delay: 8s;
+}
+
+/* 은은한 딥 그라데이션 오버레이 */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    radial-gradient(circle at center, rgba(16, 15, 14, 0.20) 0%, rgba(16, 15, 14, 0.55) 100%),
+    linear-gradient(to bottom, rgba(16, 15, 14, 0.35) 0%, rgba(16, 15, 14, 0.15) 45%, rgba(16, 15, 14, 0.58) 100%);
+}
+/* 텍스트 영역 */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 680px;
+}
+
+/* 상단 영문 소제목: 얇고 은은한 골드 */
+.hero-eyebrow {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0.34em;
+  color: rgba(214, 188, 142, 0.82);
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #f8f4ec;
+  margin-bottom: 14px;
+  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.38);
+}
+
+.hero p.hero-sub {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: clamp(18px, 2.3vw, 26px);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: rgba(248, 244, 236, 0.88);
+  margin: 0 auto 34px;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.35);
+}
+
+@media (max-width: 820px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+  .hero p.hero-sub {
+    font-size: 17px;
+  }
+}
+
+
+
+/* 버튼 */
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.btn-hero {
+  padding: 14px 28px;
+  border-radius: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+.btn-hero.primary {
+  background: rgba(246, 243, 237, 0.94);
+  color: #181614;
+  border: 1px solid rgba(246, 243, 237, 0.94);
+}
+.btn-hero.primary:hover {
+  background: #c6a972;
+  border-color: #c6a972;
+}
+.btn-hero.kakao {
+  background: rgba(254, 229, 0, 0.92);
+  color: #191919;
+  border: 1px solid rgba(254, 229, 0, 0.92);
+}
+
+/* 천천히 교차·줌인 애니메이션 */
+@keyframes heroSlide {
+  0%   { opacity: 0; transform: scale(1.0); }
+  12%  { opacity: 1; }
+  45%  { opacity: 1; transform: scale(1.06); }
+  58%  { opacity: 0; transform: scale(1.08); }
+  100% { opacity: 0; transform: scale(1.08); }
+}
+
+@media (max-width: 820px) {
+  .hero { min-height: 68vh; padding: 72px 16px; }
+
+  .top-bar-title { display: none; }
+  .top-bar-inner {
+    justify-content: flex-end;
+    padding: 8px 16px;
+  }
+  .top-bar a { font-size: 11px; }
+
+  .hero p {
+    word-break: keep-all;
+    font-size: 14px;
+  }
+}
+
+
+    /* 섹션 공통 */
+    section { padding: 72px 20px; }
+    .alt { background: var(--sub-bg); }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .sec-title { margin-bottom: 32px; }
+    .sec-title small {
+      display: block;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+    .sec-title h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; }
+
+    /* 룸 타입 */
+    .room-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 16px;
+    }
+    .room-card {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      overflow: hidden;
+      background: #fff;
+    }
+    .room-thumb {
+      height: 150px;
+      background: #eae6df;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #FAF7F2;
-      padding: 96px 20px;
-      text-align: center;
-      overflow: hidden;
-      background: #231A16;
-    }
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      background-size: cover;
-      background-position: center;
-      opacity: 0;
-      transform: scale(1.02);
-      filter: saturate(0.9) sepia(0.1) contrast(1.02) brightness(0.88);
-      animation: heroSlide 16s infinite ease-in-out;
-      z-index: 0;
-    }
-    .hero-bg.bg-1 {
-      background-image: url('images/room3.jpeg');
-      animation-delay: 0s;
-    }
-    .hero-bg.bg-2 {
-      background-image: url('images/common4.jpeg');
-      animation-delay: 8s;
-    }
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: 1;
-      background:
-        radial-gradient(circle at center, rgba(31, 24, 21, 0.25) 0%, rgba(31, 24, 21, 0.65) 100%),
-        linear-gradient(to bottom, rgba(31, 24, 21, 0.45) 0%, rgba(31, 24, 21, 0.25) 45%, rgba(31, 24, 21, 0.7) 100%);
-    }
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 700px;
-    }
-    .hero-eyebrow {
-      font-family: "Cormorant Garamond", serif;
+      color: var(--muted);
       font-size: 13px;
-      letter-spacing: 0.3em;
-      color: #E7D4B9;
-      margin-bottom: 14px;
-      text-transform: uppercase;
     }
-    .hero h1 {
-      font-family: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
-      font-size: clamp(32px, 5vw, 54px);
-      font-weight: 500;
-      line-height: 1.18;
-      color: #FAF7F2;
-      margin-bottom: 12px;
-      text-shadow: 0 2px 20px rgba(0, 0, 0, 0.4);
-    }
-    .hero p.hero-sub {
-      font-family: "Noto Sans KR", sans-serif;
-      font-size: clamp(15px, 1.8vw, 18px);
-      font-weight: 300;
-      letter-spacing: 0.02em;
-      color: rgba(250, 247, 242, 0.9);
-      margin: 0 auto 30px;
-    }
-    .hero-cta {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-    .btn-hero {
-      padding: 13px 30px;
-      border-radius: 2px;
-      font-size: 13px;
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      cursor: pointer;
-      text-decoration: none;
-      backdrop-filter: blur(8px);
-      transition: all 0.25s ease;
-    }
-    .btn-hero.primary {
-      background: rgba(250, 247, 242, 0.16);
-      color: #FAF7F2;
-      border: 1px solid rgba(250, 247, 242, 0.65);
-    }
-    .btn-hero.primary:hover {
-      background: rgba(250, 247, 242, 0.28);
-    }
-    .btn-hero.kakao {
-      background: rgba(199, 170, 134, 0.92);
-      color: #1F1815;
-      border: 1px solid rgba(199, 170, 134, 0.92);
-      font-weight: 600;
-    }
-    .btn-hero.kakao:hover {
-      background: #DFC6A3;
-    }
+    .room-card p { padding: 12px 14px; font-weight: 600; font-size: 14px; }
 
-    @keyframes heroSlide {
-      0%   { opacity: 0; transform: scale(1.0); }
-      12%  { opacity: 1; }
-      45%  { opacity: 1; transform: scale(1.06); }
-      58%  { opacity: 0; transform: scale(1.08); }
-      100% { opacity: 0; transform: scale(1.08); }
-    }
-
-    /* Editorial 2-Column Space & Facility (웜 에스프레소 + 아이보리 카드) */
-    .editorial-showcase {
-      position: relative;
-      background: linear-gradient(180deg, #2B211C 0%, #1F1815 160px);
-      color: #FAF7F2;
-      border-top: 1px solid rgba(199, 170, 134, 0.35);
-      padding: 92px 24px 110px;
-    }
-    .es-inner {
-      max-width: 1200px;
-      margin: 0 auto;
+    /* 시설 소개 */
+    .two-col {
       display: grid;
-      grid-template-columns: minmax(0, 1.48fr) minmax(300px, 1fr);
-      gap: 52px;
-      align-items: start;
-    }
-    .es-eyebrow {
-      font-family: "Cormorant Garamond", Georgia, serif;
-      font-size: 12px;
-      letter-spacing: 0.28em;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-    .es-header h2 {
-      font-family: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
-      font-size: clamp(30px, 3.6vw, 44px);
-      font-weight: 500;
-      line-height: 1.12;
-      margin: 0 0 10px;
-      color: #FAF7F2;
-    }
-    .es-header p {
-      font-size: 13px;
-      color: rgba(250, 247, 242, 0.74);
-      margin: 0 0 26px;
-    }
-    .es-rooms-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
-    .es-card {
-      cursor: pointer;
-      border: 1px solid rgba(199, 170, 134, 0.26);
-      background: #28201B;
-      transition: transform 0.22s ease, border-color 0.22s ease;
-    }
-    .es-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--gold);
-    }
-    .es-thumb {
-      aspect-ratio: 16 / 11;
-      overflow: hidden;
-      background: #332923;
-    }
-    .es-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .es-card--shared .es-thumb img {
-      filter: saturate(0.9) sepia(0.06) contrast(0.98);
-    }
-    .es-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      padding: 14px 16px;
-    }
-    .es-title {
-      font-family: "Cormorant Garamond", "Noto Sans KR", serif;
-      font-size: 19px;
-      font-weight: 600;
-      color: #FAF7F2;
-    }
-    .es-price {
-      font-size: 13.5px;
-      color: rgba(250, 247, 242, 0.82);
-    }
-    .es-price.gold { color: var(--gold); }
-
-    /* 영상 쇼케이스 스트립 */
-    .video-strip {
-      margin-top: 32px;
-      padding-top: 28px;
-      border-top: 1px solid rgba(199, 170, 134, 0.22);
-    }
-    .video-strip-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-top: 14px;
-    }
-    .video-card {
-      background: #28201B;
-      border: 1px solid rgba(199, 170, 134, 0.24);
-      overflow: hidden;
-    }
-    .video-card video {
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      object-fit: cover;
-      display: block;
-      background: #14100E;
-    }
-    .video-card p {
-      padding: 10px 12px;
-      font-size: 13px;
-      color: rgba(250, 247, 242, 0.85);
-    }
-
-    /* 우측: Sticky 시설 인덱스 */
-    .es-facility-aside {
-      position: sticky;
-      top: 96px;
-      padding: 28px;
-      border: 1px solid rgba(199, 170, 134, 0.34);
-      background: rgba(39, 31, 27, 0.94);
-    }
-    .es-facility-group + .es-facility-group { margin-top: 26px; }
-    .es-group-label {
-      font-size: 12px;
-      letter-spacing: 0.14em;
-      color: var(--gold);
-      margin-bottom: 12px;
-      text-transform: uppercase;
-    }
-    .es-list { list-style: none; }
-    .es-list li {
-      display: grid;
-      grid-template-columns: 32px 1fr;
-      gap: 10px;
-      align-items: baseline;
-      padding: 12px 0;
-      border-top: 1px solid rgba(250, 247, 242, 0.12);
-    }
-    .es-list li:last-child { border-bottom: 1px solid rgba(250, 247, 242, 0.12); }
-    .es-num { font-family: "Cormorant Garamond", serif; font-size: 13px; color: var(--gold); }
-    .es-item-title { display: block; font-size: 14px; font-weight: 500; color: #FAF7F2; }
-    .es-item-desc { display: block; font-size: 12.5px; color: rgba(250, 247, 242, 0.7); margin-top: 2px; }
-
-    /* Location & Neighborhood */
-    .location-section {
-      background: var(--bg);
-      color: var(--ink);
-      border-top: 1px solid var(--line);
-      padding: 88px 24px 96px;
-    }
-    .loc-inner { max-width: 1200px; margin: 0 auto; }
-    .loc-head { margin-bottom: 34px; }
-    .loc-eyebrow {
-      font-family: "Cormorant Garamond", serif;
-      font-size: 12px;
-      letter-spacing: 0.28em;
-      color: var(--accent);
-      margin-bottom: 8px;
-    }
-    .loc-head h2 {
-      font-family: "Cormorant Garamond", "Noto Serif KR", serif;
-      font-size: clamp(30px, 3.6vw, 44px);
-      font-weight: 500;
-      line-height: 1.12;
-      color: var(--ink);
-    }
-    .loc-head p { margin: 8px 0 0; font-size: 13.5px; color: var(--muted); }
-    .loc-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
       gap: 24px;
-      align-items: stretch;
     }
-    .loc-info-panel {
+    .info-card {
+      background: #fff;
       border: 1px solid var(--line);
-      background: #FFFDF9;
-      padding: 32px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 24px;
-      box-shadow: 0 12px 30px rgba(45, 34, 29, 0.05);
+      padding: 28px;
+      border-radius: 6px;
     }
-    .loc-label { font-size: 12px; letter-spacing: 0.16em; color: var(--accent); margin-bottom: 10px; }
-    .loc-address { font-size: 18px; font-weight: 600; color: var(--ink); margin-bottom: 18px; }
-    .loc-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .loc-tag {
-      font-size: 12.5px;
-      color: #4A3931;
+    .info-card h3 { font-size: 18px; margin-bottom: 14px; }
+    .chip-list { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
       background: var(--sub-bg);
       border: 1px solid var(--line);
-      padding: 7px 12px;
+      padding: 6px 12px;
+      font-size: 13px;
       border-radius: 999px;
     }
-    .loc-links {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-      padding-top: 14px;
-      border-top: 1px solid var(--line);
+
+    /* 오시는 길 */
+    .map-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 28px;
+      align-items: start;
     }
-    .loc-link {
-      font-size: 13.5px;
-      font-weight: 600;
-      color: #7A5F44;
-      text-decoration: none;
-    }
-    .loc-link:hover { color: var(--ink); }
-    .loc-map-card {
+    .map-box {
       border: 1px solid var(--line);
-      background: var(--sub-bg);
-      overflow: hidden;
-      min-height: 360px;
-      height: 100%;
-    }
-    .loc-gmap-frame {
-      width: 100%;
-      height: 100%;
-      min-height: 360px;
-      border: 0;
-      display: block;
-      filter: sepia(0.18) contrast(0.96) brightness(0.99);
+      background: #eceae4;
+      height: 280px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-size: 14px;
     }
 
-    /* 토글형 컨시어지 입실 문의 (Formspree moewpklk) */
+    /* 토글형 컨시어지 입실 문의 */
     .toggle-inquiry {
       background: var(--dark-panel);
-      color: #FAF7F2;
-      padding: 84px 20px 104px;
+      color: #f4f1ea;
+      padding: 84px 20px;
     }
     .toggle-inquiry-inner {
       max-width: 920px;
       margin: 0 auto;
-      border-top: 1px solid rgba(199, 170, 134, 0.45);
-      border-bottom: 1px solid rgba(199, 170, 134, 0.45);
+      border-top: 1px solid rgba(198, 169, 114, 0.45);
+      border-bottom: 1px solid rgba(198, 169, 114, 0.45);
     }
     .toggle-trigger {
       width: 100%;
       background: transparent;
       border: none;
-      color: #FAF7F2;
+      color: #f4f1ea;
       padding: 28px 8px;
       display: flex;
       justify-content: space-between;
@@ -517,16 +392,23 @@
       color: var(--gold);
       margin-bottom: 6px;
     }
-    .toggle-trigger strong { font-size: clamp(22px, 3vw, 30px); font-weight: 400; letter-spacing: -0.02em; }
+    .toggle-trigger strong {
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+    }
     .toggle-icon {
       font-size: 13px;
       letter-spacing: 0.14em;
       color: var(--gold);
-      border: 1px solid rgba(199, 170, 134, 0.5);
+      border: 1px solid rgba(198, 169, 114, 0.5);
       padding: 10px 16px;
       white-space: nowrap;
     }
-    .toggle-panel { display: none; padding: 8px 8px 36px; }
+    .toggle-panel {
+      display: none;
+      padding: 8px 8px 36px;
+    }
     .toggle-panel.is-open { display: block; }
     .inquiry-grid {
       display: grid;
@@ -538,7 +420,7 @@
       display: block;
       font-size: 11px;
       letter-spacing: 0.14em;
-      color: rgba(250, 247, 242, 0.65);
+      color: rgba(244, 241, 234, 0.65);
       margin-bottom: 8px;
     }
     .inquiry-field input,
@@ -547,76 +429,79 @@
       width: 100%;
       background: transparent;
       border: none;
-      border-bottom: 1px solid rgba(250, 247, 242, 0.28);
-      color: #FAF7F2;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+      color: #f4f1ea;
       font-family: inherit;
       font-size: 15px;
       padding: 10px 0;
       outline: none;
     }
-    .inquiry-field select option { background: #28201B; color: #FAF7F2; }
+    .inquiry-field select option { background: #1c1917; color: #f4f1ea; }
     .inquiry-field input:focus,
     .inquiry-field select:focus,
     .inquiry-field textarea:focus { border-bottom-color: var(--gold); }
-    .inquiry-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+    .inquiry-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+    }
     .inquiry-submit {
       flex: 1;
       min-width: 220px;
       padding: 15px 22px;
       background: var(--gold);
-      color: #1F1815;
+      color: var(--dark-panel);
       border: 1px solid var(--gold);
       font-weight: 700;
       font-size: 14px;
       cursor: pointer;
     }
+    .inquiry-submit:disabled { opacity: 0.6; cursor: not-allowed; }
     .inquiry-call {
       padding: 15px 20px;
       background: transparent;
-      color: #FAF7F2;
-      border: 1px solid rgba(250, 247, 242, 0.3);
+      color: #f4f1ea;
+      border: 1px solid rgba(255, 255, 255, 0.3);
       font-size: 14px;
       text-decoration: none;
     }
-    .inquiry-feedback { margin-top: 14px; font-size: 13px; min-height: 20px; color: #E7D4B9; }
+    .inquiry-feedback {
+      margin-top: 14px;
+      font-size: 13px;
+      min-height: 20px;
+      color: #e4cfa9;
+    }
     .inquiry-feedback.is-error { color: #f87171; }
 
     /* 플로팅 버튼 */
     .floating-btns {
       position: fixed;
-      right: 16px;
-      bottom: 18px;
+      right: 18px;
+      bottom: 22px;
       z-index: 50;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 10px;
     }
     .fab {
-      padding: 10px 16px;
+      padding: 12px 18px;
       border-radius: 999px;
       border: none;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
+      font-size: 14px;
+      font-weight: 700;
       cursor: pointer;
-      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.16);
     }
-    .fab.call {
-      background: rgba(45, 34, 29, 0.95);
-      color: #FAF7F2;
-      border: 1px solid rgba(199, 170, 134, 0.35);
-    }
-    .fab.kakao {
-      background: rgba(199, 170, 134, 0.96);
-      color: #1F1815;
-    }
+    .fab.call { background: var(--brand); color: #fff; }
+    .fab.kakao { background: var(--kakao); color: #191919; }
 
-    /* 모달 & 라이트박스 */
+    /* 팝업 모달 */
     .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(20, 15, 12, 0.65);
+      background: rgba(0,0,0,0.55);
       z-index: 100;
       align-items: center;
       justify-content: center;
@@ -624,18 +509,23 @@
     }
     .modal-backdrop.open { display: flex; }
     .modal-box {
-      background: #FFFDF9;
-      color: var(--ink);
+      background: #fff;
       width: min(380px, 100%);
-      border-radius: 8px;
-      padding: 30px 24px;
+      border-radius: 10px;
+      padding: 32px 26px;
       text-align: center;
-      border: 1px solid var(--line);
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
     }
     .modal-box h3 { font-size: 20px; margin-bottom: 10px; }
-    .modal-box p { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
-    .phone-big { font-size: 24px; font-weight: 700; color: var(--brand); margin-bottom: 20px; display: block; text-decoration: none; }
+    .modal-box p { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+    .phone-big {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--brand);
+      margin-bottom: 22px;
+      display: block;
+      text-decoration: none;
+    }
     .modal-actions { display: flex; flex-direction: column; gap: 8px; }
     .modal-actions a, .modal-actions button {
       padding: 12px;
@@ -645,32 +535,12 @@
       text-decoration: none;
       border: 1px solid var(--line);
       cursor: pointer;
-      background: #FAF7F2;
-      color: var(--ink);
-    }
-    .lightbox-box {
-      max-width: 820px;
-      width: 100%;
-      background: #1F1815;
-      border: 1px solid rgba(199, 170, 134, 0.45);
-      padding: 16px;
-      text-align: center;
-      color: #FAF7F2;
-    }
-    .lightbox-box img { max-width: 100%; max-height: 75vh; object-fit: contain; display: block; margin: 0 auto 12px; }
-    .lightbox-close {
-      background: var(--gold);
-      color: #1F1815;
-      border: none;
-      padding: 8px 18px;
-      font-weight: 700;
-      cursor: pointer;
     }
 
     footer {
-      background: #1B1411;
-      color: rgba(250, 247, 242, 0.74);
-      padding: 38px 20px 84px;
+      background: #1c1917;
+      color: rgba(255,255,255,0.72);
+      padding: 40px 20px;
       font-size: 13px;
     }
     .footer-inner {
@@ -681,47 +551,480 @@
       gap: 20px;
       flex-wrap: wrap;
     }
-    footer a { color: #E7D4B9; text-decoration: none; }
+    footer a { color: #e4cfa9; text-decoration: none; }
 
-    @media (max-width: 960px) {
-      .es-inner { grid-template-columns: 1fr; gap: 40px; }
-      .es-facility-aside { position: static; }
-      .loc-grid { grid-template-columns: 1fr; }
-      .video-strip-grid { grid-template-columns: 1fr; }
-    }
     @media (max-width: 820px) {
       .menu { display: none; }
       .mobile-menu { display: flex; justify-content: space-around; }
-      .top-bar-title { display: none; }
-      .hero { min-height: 68vh; padding: 72px 16px; }
+      .map-grid { grid-template-columns: 1fr; }
+      .room-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .room-thumb { height: 125px; }
+      section { padding: 52px 16px; }
+      .hero { padding: 68px 16px; }
     }
     @media (max-width: 720px) {
       .inquiry-grid { grid-template-columns: 1fr; }
-      .es-rooms-grid { grid-template-columns: 1fr; }
     }
+    /* === 1. 버튼 노란색·중복 제거 (호텔식 미니멀 라인 버튼) === */
+.btn-sm.call,
+.btn-sm.kakao {
+  background: transparent;
+  color: #1c1917;
+  border: 1px solid #d4cfc7;
+  border-radius: 2px;
+  font-weight: 500;
+  font-size: 12px;
+  padding: 8px 12px;
+}
+.btn-sm.call:hover,
+.btn-sm.kakao:hover {
+  background: #1c1917;
+  color: #fff;
+  border-color: #1c1917;
+}
+
+/* 히어로 가운데 버튼: 반투명 글래스 + 샴페인 골드 */
+.btn-hero {
+  border-radius: 2px !important;
+  font-weight: 400 !important;
+  letter-spacing: 0.08em !important;
+  font-size: 13px !important;
+  padding: 13px 32px !important;
+  backdrop-filter: blur(8px);
+}
+.btn-hero.primary {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+}
+.btn-hero.kakao {
+  background: rgba(198, 169, 114, 0.85) !important;
+  color: #141414 !important;
+  border: 1px solid rgba(198, 169, 114, 0.85) !important;
+}
+
+/* === 2. 우측 하단 플로팅 버튼: 작고 심플한 다크톤으로 정리 === */
+.floating-btns {
+  right: 16px;
+  bottom: 18px;
+  gap: 8px;
+}
+.fab {
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+}
+.fab.call {
+  background: rgba(28, 25, 23, 0.92);
+  color: #f4f1ea;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+.fab.kakao {
+  background: rgba(198, 169, 114, 0.95);
+  color: #141414;
+}
+
+/* === 3. 상단 3단 답답함 완화 (헤더 더 얇고 미니멀하게) === */
+.top-bar {
+  background: #141414;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.nav {
+  padding: 12px 18px;
+}
+.mobile-menu a {
+  font-size: 12px;
+  color: #555;
+  padding: 10px 10px;
+}
+/* 3x3 Space & Rates Grid */
+/* === Editorial 2-Column Space & Facility === */
+.editorial-showcase {
+  position: relative;
+  background: linear-gradient(180deg, #1d1b19 0%, #161514 140px);
+  color: #f6f2ea;
+  border-top: 1px solid rgba(184, 152, 92, 0.35);
+  padding: 92px 24px 124px; /* 플로팅 버튼과 하단 여백 확보 */
+}
+
+.es-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.48fr) minmax(300px, 1fr);
+  gap: 56px;
+  align-items: start;
+}
+
+.es-eyebrow {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  color: #b8985c;
+  margin-bottom: 8px;
+}
+
+.es-header h2 {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 500;
+  line-height: 1.12;
+  margin: 0 0 10px;
+  color: #f6f2ea;
+}
+
+.es-header p {
+  font-size: 13px;
+  color: rgba(246, 242, 234, 0.72);
+  margin: 0 0 28px;
+}
+
+/* 좌측: 공간 & 요금 (2열 큰 카드) */
+.es-rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.es-card {
+  cursor: pointer;
+  border: 1px solid rgba(246, 242, 234, 0.14);
+  background: #1e1c1a;
+  transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.es-card:hover {
+  transform: translateY(-3px);
+  border-color: #b8985c;
+}
+
+.es-thumb {
+  aspect-ratio: 16 / 11;
+  overflow: hidden;
+  background: #262320;
+}
+
+.es-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.es-card--shared .es-thumb img {
+  filter: saturate(0.88) contrast(0.97);
+}
+
+.es-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 14px 16px;
+}
+
+.es-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #f6f2ea;
+}
+
+.es-price {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  color: rgba(246, 242, 234, 0.82);
+}
+
+.es-price.gold {
+  color: #b8985c;
+}
+
+/* 우측: Sticky 시설 인덱스 */
+.es-facility-aside {
+  position: sticky;
+  top: 96px;
+  padding: 28px 28px 32px;
+  border: 1px solid rgba(184, 152, 92, 0.28);
+  background: rgba(25, 23, 21, 0.92);
+}
+
+.es-facility-group + .es-facility-group {
+  margin-top: 28px;
+}
+
+.es-group-label {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: #b8985c;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.es-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.es-list li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: 10px;
+  align-items: baseline;
+  padding: 12px 0;
+  border-top: 1px solid rgba(246, 242, 234, 0.12);
+}
+
+.es-list li:last-child {
+  border-bottom: 1px solid rgba(246, 242, 234, 0.12);
+}
+
+.es-num {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 13px;
+  color: #b8985c;
+}
+
+.es-item-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #f6f2ea;
+}
+
+.es-item-desc {
+  display: block;
+  font-size: 12.5px;
+  color: rgba(246, 242, 234, 0.68);
+  margin-top: 2px;
+}
+
+/* 모바일: 1열 스택 전환 */
+@media (max-width: 960px) {
+  .editorial-showcase {
+    padding: 72px 18px 112px;
+  }
+
+  .es-inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .es-facility-aside {
+    position: static;
+    padding: 24px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .es-rooms-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
+/* === Location & Neighborhood (Editorial Dark + 원본 정보 반영) === */
+.location-section {
+  background: #161514;
+  color: #f6f2ea;
+  border-top: 1px solid rgba(184, 152, 92, 0.35);
+  padding: 92px 24px 124px;
+}
+
+.loc-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.loc-head {
+  margin-bottom: 36px;
+}
+.loc-head p {
+  margin: 8px 0 0;
+  font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: rgba(246, 242, 234, 0.72);
+}
+
+.loc-eyebrow {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  color: #b8985c;
+  margin-bottom: 8px;
+}
+
+.loc-head h2 {
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: clamp(30px, 3.6vw, 44px);
+  font-weight: 500;
+  line-height: 1.12;
+  margin: 0;
+  color: #f6f2ea;
+}
+.loc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.loc-info-panel {
+  border: 1px solid rgba(184, 152, 92, 0.28);
+  background: rgba(25, 23, 21, 0.92);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+.loc-label {
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: #b8985c;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.loc-address {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f6f2ea;
+  margin-bottom: 18px;
+}
+
+.loc-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.loc-tag {
+  font-size: 12.5px;
+  color: rgba(246, 242, 234, 0.88);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(184, 152, 92, 0.35);
+  padding: 7px 12px;
+  border-radius: 999px;
+}
+
+.loc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #b8985c;
+  text-decoration: none;
+  padding-top: 14px;
+  border-top: 1px solid rgba(246, 242, 234, 0.12);
+  width: fit-content;
+}
+
+.loc-link:hover {
+  color: #e4cfa9;
+}
+
+.loc-map-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+  min-width: 0;
+}
+
+.loc-map-card {
+  position: relative;
+  flex: 1 1 auto;
+  border: 1px solid rgba(184, 152, 92, 0.34);
+  background: #1b1917;
+  border-radius: 6px;
+  overflow: hidden;
+  min-height: 360px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.loc-gmap-frame {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+  display: block;
+  filter: invert(92%) hue-rotate(180deg) contrast(88%) brightness(84%) saturate(35%);
+  transition: filter 0.35s ease;
+}
+
+.loc-map-card:hover .loc-gmap-frame {
+  filter: invert(89%) hue-rotate(185deg) contrast(92%) brightness(90%) saturate(48%);
+}
+
+.loc-map-footer {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.loc-map-source {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  color: rgba(246, 242, 234, 0.65);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.loc-map-source:hover {
+  color: #b8985c;
+}
+
+@media (max-width: 900px) {
+  .location-section {
+    padding: 72px 18px 112px;
+  }
+  .loc-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .loc-info-panel {
+    padding: 24px 20px;
+    height: auto;
+  }
+  .loc-map-wrap {
+    height: auto;
+  }
+  .loc-map-card,
+  .loc-gmap-frame {
+    min-height: 270px;
+  }
+}
+
+
   </style>
 </head>
 <body>
 
-  <!-- 상단 자매 지점 바 -->
-  <div class="top-bar">
+  <!-- 자매 지점 안내 바 -->
+<!-- 자매 지점 안내 바 -->
+<div class="top-bar">
     <div class="top-bar-inner">
-      <span class="top-bar-title">메가스페이스 회기점 · 여성 전용 풀옵션 원룸</span>
-      <a href="https://seong-eun12.github.io/thenurim-cheongnyangni/" target="_blank" rel="noopener">
-        함께 운영하는 지점 · 레지던스 더누림 프리미엄원룸텔 청량리역점 →
-      </a>
+      <span class="top-bar-title">레지던스 더누림 프리미엄원룸텔 청량리역점</span>
+      <a href="https://seong-eun12.github.io/megaspacesite/" target="_blank" rel="noopener">함께 운영하는 지점 · 메가스페이스 회기점 →</a>
     </div>
   </div>
+  
 
   <!-- 헤더 -->
   <header>
     <div class="nav">
       <a href="#" class="logo">
-        <img src="images/logo.jpg" alt="메가스페이스 로고" />
-        <div>
-          <strong>메가스페이스 회기점</strong>
-          <span>HOEGI · WOMEN ONLY</span>
-        </div>
+        <strong>레지던스 더누림</strong>
+        <span>CHEONGNYANGNI</span>
       </a>
       <nav class="menu">
         <a href="#space">공간 소개<small>Space</small></a>
@@ -730,8 +1033,8 @@
         <a href="#qna">입실 문의<small>Q&amp;A</small></a>
       </nav>
       <div class="nav-btns">
-        <button type="button" class="btn-sm" onclick="openModal('callModal')">전화하기</button>
-        <button type="button" class="btn-sm" onclick="openModal('kakaoModal')">카톡 문의</button>
+        <button class="btn-sm call" onclick="openModal('callModal')">전화하기</button>
+        <button class="btn-sm kakao" onclick="openModal('kakaoModal')">카톡 문의</button>
       </div>
     </div>
     <nav class="mobile-menu">
@@ -742,382 +1045,497 @@
     </nav>
   </header>
 
-  <!-- 히어로 -->
-  <section class="hero">
-    <div class="hero-bg bg-1" aria-hidden="true"></div>
-    <div class="hero-bg bg-2" aria-hidden="true"></div>
+<!-- 히어로 (객실 + 복도 배경 교차) -->
+<section class="hero">
+  <div class="hero-bg bg-1" aria-hidden="true"></div>
+  <div class="hero-bg bg-2" aria-hidden="true"></div>
 
-    <div class="hero-content">
-      <div class="hero-eyebrow">Women-Only Residence · Hoegi</div>
-      <h1>Megaspace Residence Hoegi</h1>
-      <p class="hero-sub">신축 · 프리미엄 여성 전용 풀옵션 원룸</p>
-      <div class="hero-cta">
-        <button type="button" class="btn-hero primary" onclick="openModal('callModal')">
-          전화 문의 <span class="lang-sub">Call</span>
-        </button>
-        <button type="button" class="btn-hero kakao" onclick="openModal('kakaoModal')">
-          카카오톡 문의 <span class="lang-sub">KakaoTalk</span>
-        </button>
-      </div>
+  <div class="hero-content">
+    <h1>The Nurim Residence Cheongnyangni</h1>
+    <p class="hero-sub">A Premium Studio One-Roomtel</p>
+    <div class="hero-cta">
+      <button type="button" class="btn-hero primary" onclick="openModal('callModal')">
+        전화 문의 <span class="lang-sub">Call</span>
+      </button>
+      <button type="button" class="btn-hero kakao" onclick="openModal('kakaoModal')">
+        카카오톡 문의 <span class="lang-sub">KakaoTalk</span>
+      </button>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 공간 소개 + 시설 인덱스 -->
+  
+  <!-- 공간 소개 -->
   <section class="editorial-showcase" id="space">
     <div class="es-inner">
+      <!-- 좌측: Rooms & Monthly Rates -->
       <div class="es-rooms-col">
         <div class="es-header">
           <div class="es-eyebrow">SPACE &amp; RATES</div>
-          <h2>Rooms &amp; Shared Spaces</h2>
-          <p>사진을 클릭하면 크게 볼 수 있으며, 객실 타입별 월 이용료 안내입니다.</p>
+          <h2>Rooms &amp; Monthly Rates</h2>
+          <p>사진을 클릭하면 크게 볼 수 있으며, 1인 기준 월 이용료입니다.</p>
         </div>
-
+  
         <div class="es-rooms-grid">
-          <article class="es-card" onclick="openLightbox('images/room1.jpeg', 'STANDARD ROOM · 600,000원')">
-            <div class="es-thumb"><img src="images/room1.jpeg" alt="STANDARD ROOM"></div>
+          <article class="es-card" onclick="openLightbox('images/room1.png', 'Economic II · ₩750,000/mo')">
+            <div class="es-thumb"><img src="images/room1.png" alt="Economic II"></div>
             <div class="es-meta">
-              <span class="es-title">STANDARD ROOM</span>
-              <span class="es-price">600,000원</span>
+              <span class="es-title">Economic II</span>
+              <span class="es-price">₩750,000</span>
             </div>
           </article>
-
-          <article class="es-card" onclick="openLightbox('images/room2.jpeg', 'DELUXE ROOM · 650,000원')">
-            <div class="es-thumb"><img src="images/room2.jpeg" alt="DELUXE ROOM"></div>
+  
+          <article class="es-card" onclick="openLightbox('images/room2.png', 'Economic I · ₩780,000/mo')">
+            <div class="es-thumb"><img src="images/room2.png" alt="Economic I"></div>
             <div class="es-meta">
-              <span class="es-title">DELUXE ROOM</span>
-              <span class="es-price">650,000원</span>
+              <span class="es-title">Economic I</span>
+              <span class="es-price">₩780,000</span>
             </div>
           </article>
-
-          <article class="es-card" onclick="openLightbox('images/room3.jpeg', 'SUITE ROOM · 700,000원 / 750,000원')">
-            <div class="es-thumb"><img src="images/room3.jpeg" alt="SUITE ROOM"></div>
+  
+          <article class="es-card" onclick="openLightbox('images/room3.png', 'Standard Room · ₩830,000/mo')">
+            <div class="es-thumb"><img src="images/room3.png" alt="Standard Room"></div>
             <div class="es-meta">
-              <span class="es-title">SUITE ROOM</span>
-              <span class="es-price">700,000원 / 750,000원</span>
+              <span class="es-title">Standard Room</span>
+              <span class="es-price">₩830,000</span>
             </div>
           </article>
-
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common1.jpeg', '공용 주방 · Included')">
-            <div class="es-thumb"><img src="images/common1.jpeg" alt="공용 주방"></div>
+  
+          <article class="es-card" onclick="openLightbox('images/room4.png', 'Deluxe Room · ₩880,000/mo')">
+            <div class="es-thumb"><img src="images/room4.png" alt="Deluxe Room"></div>
             <div class="es-meta">
-              <span class="es-title">Shared Kitchen</span>
+              <span class="es-title">Deluxe Room</span>
+              <span class="es-price">₩880,000</span>
+            </div>
+          </article>
+  
+          <article class="es-card" onclick="openLightbox('images/room5.png', 'Suite Room I · ₩930,000–950,000/mo')">
+            <div class="es-thumb"><img src="images/room5.png" alt="Suite Room I"></div>
+            <div class="es-meta">
+              <span class="es-title">Suite Room I</span>
+              <span class="es-price">₩930,000</span>
+            </div>
+          </article>
+  
+          <article class="es-card" onclick="openLightbox('images/room6.png', 'Suite Room II · ₩930,000–950,000/mo')">
+            <div class="es-thumb"><img src="images/room6.png" alt="Suite Room II"></div>
+            <div class="es-meta">
+              <span class="es-title">Suite Room II</span>
+              <span class="es-price">₩950,000</span>
+            </div>
+          </article>
+  
+          <article class="es-card es-card--shared" onclick="openLightbox('images/Laundry.png', 'Laundry · Included')">
+            <div class="es-thumb"><img src="images/Laundry.png" alt="Laundry"></div>
+            <div class="es-meta">
+              <span class="es-title">Laundry</span>
               <span class="es-price gold">Included</span>
             </div>
           </article>
 
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common2.jpeg', '공용 인덕션 · Included')">
-            <div class="es-thumb"><img src="images/common2.jpeg" alt="공용 인덕션"></div>
+          <article class="es-card es-card--shared" onclick="openLightbox('images/Laundry2.png', 'Laundry 2 · Included')">
+            <div class="es-thumb"><img src="images/Laundry2.png" alt="Laundry 2"></div>
             <div class="es-meta">
-              <span class="es-title">Induction &amp; Hood</span>
+              <span class="es-title">Laundry 2</span>
+              <span class="es-price gold">Included</span>
+            </div>
+          </article>
+  
+          <article class="es-card es-card--shared" onclick="openLightbox('images/Kitchen.png', 'Kitchen · Included')">
+            <div class="es-thumb"><img src="images/Kitchen.png" alt="Kitchen"></div>
+            <div class="es-meta">
+              <span class="es-title">Kitchen</span>
               <span class="es-price gold">Included</span>
             </div>
           </article>
 
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common6.jpeg', '전자레인지·전기밥솥·쌀 · Included')">
-            <div class="es-thumb"><img src="images/common6.jpeg" alt="전자레인지·전기밥솥·쌀"></div>
+          <article class="es-card es-card--shared" onclick="openLightbox('images/Service.png', 'Service · Included')">
+            <div class="es-thumb"><img src="images/Service.png" alt="Service"></div>
             <div class="es-meta">
-              <span class="es-title">Pantry &amp; Rice</span>
+              <span class="es-title">Service</span>
               <span class="es-price gold">Included</span>
             </div>
           </article>
-
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common3.jpeg', '냉·온수 정수기 · Included')">
-            <div class="es-thumb"><img src="images/common3.jpeg" alt="냉·온수 정수기"></div>
-            <div class="es-meta">
-              <span class="es-title">Water Purifier</span>
-              <span class="es-price gold">Included</span>
-            </div>
-          </article>
-
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common4.jpeg', '복도 전경 · Included')">
-            <div class="es-thumb"><img src="images/common4.jpeg" alt="복도 전경"></div>
-            <div class="es-meta">
-              <span class="es-title">Corridor</span>
-              <span class="es-price gold">Included</span>
-            </div>
-          </article>
-
-          <article class="es-card es-card--shared" onclick="openLightbox('images/common5.jpeg', '개인 신발장 · Included')">
-            <div class="es-thumb"><img src="images/common5.jpeg" alt="개인 신발장"></div>
-            <div class="es-meta">
-              <span class="es-title">Shoe Locker</span>
-              <span class="es-price gold">Included</span>
-            </div>
-          </article>
-
-          <article class="es-card es-card--shared" onclick="openLightbox('images/logo2.jpg', '메가스페이스 회기점 건물 외관')">
-            <div class="es-thumb"><img src="images/logo2.jpg" alt="건물 외관"></div>
-            <div class="es-meta">
-              <span class="es-title">Building Exterior</span>
-              <span class="es-price gold">Hoegi 2·3F</span>
-            </div>
-          </article>
-        </div>
-
-        <div class="video-strip">
-          <div class="es-eyebrow">ROOM TOURS</div>
-          <div class="video-strip-grid">
-            <div class="video-card">
-              <video controls preload="metadata">
-                <source src="videos/place1.mp4" type="video/mp4" />
-              </video>
-              <p>Room1 투어 영상</p>
-            </div>
-            <div class="video-card">
-              <video controls preload="metadata">
-                <source src="videos/place2.mp4" type="video/mp4" />
-              </video>
-              <p>Room2 투어 영상</p>
-            </div>
-            <div class="video-card">
-              <video controls preload="metadata">
-                <source src="videos/place3.mp4" type="video/mp4" />
-              </video>
-              <p>Room3 투어 영상</p>
-            </div>
-          </div>
         </div>
       </div>
-
+  
+      <!-- 우측: Sticky 시설 소개 -->
       <aside class="es-facility-aside" id="facility" aria-label="시설 소개">
         <div class="es-header">
           <div class="es-eyebrow">FACILITY</div>
-          <h2>Security &amp; Care</h2>
-          <p>여성 전용 보안과 위생 관리 항목을 정리했습니다.</p>
+          <h2>Facilities &amp; Included</h2>
+          <p>개인 객실 사양과 공용 이용 항목을 한눈에 정리했습니다.</p>
         </div>
-
+  
         <div class="es-facility-group">
           <div class="es-group-label">Private &amp; Security</div>
           <ul class="es-list">
-            <li><span class="es-num">01</span><div><span class="es-item-title">디지털 도어락</span><span class="es-item-desc">최신식 도어락으로 안전한 출입 관리</span></div></li>
-            <li><span class="es-num">02</span><div><span class="es-item-title">비밀번호 3중 보안</span><span class="es-item-desc">여성 전용 출입 인증 시스템</span></div></li>
-            <li><span class="es-num">03</span><div><span class="es-item-title">매월 전문업체 방역</span><span class="es-item-desc">전실 정기 방역 및 위생 관리</span></div></li>
-            <li><span class="es-num">04</span><div><span class="es-item-title">24시간 CCTV</span><span class="es-item-desc">복도 및 주변 고화질 상시 녹화</span></div></li>
+            <li><span class="es-num">01</span><div><span class="es-item-title">각 방 도어락 &amp; 개별 에어컨</span><span class="es-item-desc">독립된 온도 제어와 출입 보안</span></div></li>
+            <li><span class="es-num">02</span><div><span class="es-item-title">투도어 냉장고 &amp; 전자레인지</span><span class="es-item-desc">객실 내 보관·조리 편의</span></div></li>
+            <li><span class="es-num">03</span><div><span class="es-item-title">개인 욕실 &amp; 건조겸용 세탁기</span><span class="es-item-desc">타입별 설치 사양 제공</span></div></li>
+            <li><span class="es-num">04</span><div><span class="es-item-title">500만 화소 CCTV</span><span class="es-item-desc">공용 동선 상시 모니터링</span></div></li>
           </ul>
         </div>
-
+  
         <div class="es-facility-group">
           <div class="es-group-label">Shared &amp; Amenities</div>
           <ul class="es-list">
-            <li><span class="es-num">05</span><div><span class="es-item-title">공용 주방 &amp; 2구 인덕션</span><span class="es-item-desc">전자레인지·전기밥솥·쌀 제공</span></div></li>
-            <li><span class="es-num">06</span><div><span class="es-item-title">정수기 &amp; 개인 신발장</span><span class="es-item-desc">필터 정기 교체 및 전실 앞 배정</span></div></li>
+            <li><span class="es-num">05</span><div><span class="es-item-title">공용 주방 &amp; 쾌적한 복도</span><span class="es-item-desc">정돈된 조리 공간과 동선</span></div></li>
+            <li><span class="es-num">06</span><div><span class="es-item-title">생활 편의 제공</span><span class="es-item-desc">세탁세제·라면·냉온정수기·원두커피</span></div></li>
           </ul>
         </div>
       </aside>
     </div>
   </section>
+  
 
   <!-- 오시는 길 -->
   <section class="location-section" id="map">
     <div class="loc-inner">
       <div class="loc-head">
         <div class="loc-eyebrow">MAP</div>
-        <h2>Location &amp; Neighborhood</h2>
-        <p>오시는 길 및 주변 환경 (매일 00:00 ~ 24:00 · 070-8065-8831)</p>
+      <h2>Location &amp; Neighborhood</h2>
+      <p>오시는 길 및 주변 환경</p>
       </div>
-
+  
       <div class="loc-grid">
         <div class="loc-info-panel">
           <div>
             <div class="loc-label">위치 안내</div>
-            <div class="loc-address">서울특별시 동대문구 회기로 117, 2·3층 (회기동)</div>
+            <div class="loc-address">서울특별시 동대문구 왕산로 253-1 5층</div>
             <div class="loc-tags">
-              <span class="loc-tag">경희대학교</span>
-              <span class="loc-tag">한국외국어대학교</span>
-              <span class="loc-tag">고려대학교</span>
-              <span class="loc-tag">KAIST 서울캠퍼스</span>
-              <span class="loc-tag">경희대병원</span>
-              <span class="loc-tag">KIST · 한국바이오생명공학연구원</span>
-              <span class="loc-tag">회기역 맛집 · 편의점 · 대형마트</span>
+              <span class="loc-tag">청량리역</span>
+              <span class="loc-tag">롯데백화점 청량리점</span>
+              <span class="loc-tag">경희대·외대·시립대·고려대·한양대 접근성</span>
+              <span class="loc-tag">경희의료원·성심병원·고려대병원·KAIST 접근성</span>
             </div>
           </div>
-
-          <div class="loc-links">
-            <a class="loc-link" href="https://map.naver.com/v5/entry/place/1713464640" target="_blank" rel="noopener">
-              네이버 지도에서 보기 →
-            </a>
-            <a class="loc-link" href="https://blog.naver.com/megaspace_/223491402277" target="_blank" rel="noopener">
-              블로그 상세 후기 →
-            </a>
+  
+          <a
+            class="loc-link"
+            href="https://map.naver.com/v5/search/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC%20%EC%99%95%EC%82%B0%EB%A1%9C%20253-1"
+            target="_blank"
+            rel="noopener"
+          >
+            네이버 지도에서 길찾기 →
+          </a>
+        </div>
+  
+        <div class="loc-map-wrap">
+            <div class="loc-map-card" id="googleMapBox">
+              <iframe
+                class="loc-gmap-frame"
+                title="Google Map - 서울특별시 동대문구 왕산로 253-1"
+                src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC+%EC%99%95%EC%82%B0%EB%A1%9C+253-1&hl=ko&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <div class="loc-map-footer">
+              <a
+                class="loc-map-source"
+                href="https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC+%EC%99%95%EC%82%B0%EB%A1%9C+253-1"
+                target="_blank"
+                rel="noopener"
+              >
+                Google Map ↗
+              </a>
+            </div>
           </div>
-        </div>
-
-        <div class="loc-map-card">
-          <iframe
-            class="loc-gmap-frame"
-            title="Google Map - 서울특별시 동대문구 회기로 117"
-            src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C+%EB%8F%99%EB%8C%80%EB%AC%B8%EA%B5%AC+%ED%9A%8C%EA%B8%B0%EB%A1%9C+117&hl=ko&z=16&output=embed"
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
-            allowfullscreen
-          ></iframe>
-        </div>
-      </div>
-    </div>
+          
   </section>
-
-  <!-- 토글형 입실 문의 (Formspree moewpklk) -->
-  <section class="toggle-inquiry" id="qna">
+  
+<!-- 토글형 입실 문의 (Formspree 이메일 즉시 접수) -->
+<section id="qna" class="toggle-inquiry">
     <div class="toggle-inquiry-inner">
-      <button type="button" class="toggle-trigger" id="inquiryToggleBtn" aria-expanded="false" aria-controls="inquiryPanel">
+      <button
+        type="button"
+        class="toggle-trigger"
+        aria-expanded="false"
+        aria-controls="inquiryTogglePanel"
+        onclick="toggleInquiryPanel(this)"
+      >
         <div>
-          <span class="eyebrow">CONCIERGE INQUIRY</span>
-          <strong>입실 문의 남기기</strong>
+          <span class="eyebrow">PRIVATE INQUIRY · DIRECT SUBMIT</span>
+          <strong>입실 문의 남기기 <span class="lang-sub">Inquiry</span></strong>
         </div>
-        <span class="toggle-icon" id="inquiryToggleLabel">OPEN +</span>
+        <span class="toggle-icon" id="inquiryToggleLabel">열기 +</span>
       </button>
-
-      <div class="toggle-panel" id="inquiryPanel">
-        <form action="https://formspree.io/f/moewpklk" method="POST" id="inquiryForm">
-          <input type="hidden" name="지점" value="메가스페이스 회기점" />
+  
+      <div id="inquiryTogglePanel" class="toggle-panel">
+        <form id="directInquiryForm" onsubmit="submitDirectInquiry(event)">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+  
           <div class="inquiry-grid">
             <div class="inquiry-field">
-              <label for="inq-name">이름 *</label>
-              <input id="inq-name" type="text" name="name" placeholder="홍길동" required />
+              <label for="inqName">성함 * <span class="lang-sub">Name</span></label>
+              <input type="text" id="inqName" name="name" placeholder="예: 홍길동 / Hong Gildong" required />
             </div>
             <div class="inquiry-field">
-              <label for="inq-phone">연락처 *</label>
-              <input id="inq-phone" type="tel" name="phone" placeholder="010-0000-0000" required />
+              <label for="inqPhone">연락처 * <span class="lang-sub">Phone</span></label>
+              <input type="tel" id="inqPhone" name="phone" placeholder="010-0000-0000" required />
             </div>
+          </div>
+  
+          <div class="inquiry-grid">
             <div class="inquiry-field">
-              <label for="inq-date">희망 입실일</label>
-              <input id="inq-date" type="date" name="move_in_date" />
-            </div>
-            <div class="inquiry-field">
-              <label for="inq-room">희망 객실</label>
-              <select id="inq-room" name="room_type">
-                <option value="미정 / 상담 후 결정">미정 / 상담 후 결정</option>
-                <option value="STANDARD ROOM (600,000원)">STANDARD ROOM (600,000원)</option>
-                <option value="DELUXE ROOM (650,000원)">DELUXE ROOM (650,000원)</option>
-                <option value="SUITE ROOM (700,000원 / 750,000원)">SUITE ROOM (700,000원 / 750,000원)</option>
+              <label for="inqRoom">희망 룸 타입 * <span class="lang-sub">Room Type</span></label>
+              <select id="inqRoom" name="room_type" required>
+                <option value="" disabled selected>선택해주세요 / Select</option>
+                <option value="룸 01">이코노믹 01 / Economic Room 01</option>
+                <option value="룸 타입 02">이코노믹 02 / Economic Room 02</option>
+                <option value="룸 타입 03">스탠다드 룸 / Standard Room </option>
+                <option value="룸 타입 04">디럭스 룸 / Deluxe Room </option>
+                <option value="룸 타입 05">스위트름 01 / Suite Room 01</option>
+                <option value="룸 타입 06">스위트룸 02 / Suite Room 02</option>
+                <option value="방문 상담 후 결정">방문 상담 후 결정 / Decide After Visit</option>
               </select>
             </div>
+            <div class="inquiry-field">
+              <label for="inqMoveIn">입실 희망 시기 <span class="lang-sub">Move-in Date</span></label>
+              <input type="text" id="inqMoveIn" name="move_in_date" placeholder="예: 1월 초 / Early Jan" />
+            </div>
           </div>
+  
           <div class="inquiry-field">
-            <label for="inq-message">문의 내용</label>
-            <textarea id="inq-message" name="message" rows="3" placeholder="거주 기간, 방문 상담 가능 시간 등 궁금한 점을 남겨주세요."></textarea>
+            <label for="inqMsg">문의 내용 * <span class="lang-sub">Message</span></label>
+            <textarea
+              id="inqMsg"
+              name="message"
+              rows="3"
+              maxlength="500"
+              placeholder="거주 기간, 궁금한 점을 적어주세요. / Stay duration, questions"
+              required
+            ></textarea>
           </div>
+  
           <div class="inquiry-actions">
-            <button type="submit" class="inquiry-submit">입실 문의 보내기</button>
-            <a href="tel:07080658831" class="inquiry-call">전화 070-8065-8831</a>
+            <button type="submit" class="inquiry-submit" id="inquirySubmitBtn">
+              바로 접수하기 <span class="btn-sub">Submit</span>
+            </button>
+            <a href="tel:010-4951-1081" class="inquiry-call">전화 연결 (010-4951-1081)</a>
           </div>
-          <p class="inquiry-feedback" id="inquiryFeedback" role="status"></p>
+  
+          <p class="inquiry-feedback" id="inquiryFeedback" role="status" aria-live="polite"></p>
         </form>
       </div>
     </div>
   </section>
-
+  
   <!-- 푸터 -->
   <footer>
     <div class="footer-inner">
       <div>
-        <p>상호명: 메가스페이스 회기점 · 대표자: 남명이</p>
-        <p>서울특별시 동대문구 회기로 117, 2·3층 (회기동)</p>
+        <strong style="color:#fff;">레지던스 더누림 프리미엄원룸텔 청량리역점</strong><br />
+        A. 서울특별시 동대문구 왕산로 253-1 5층 · T. 010-4951-1081
       </div>
       <div>
-        <p>
-          함께 운영하는 지점 :
-          <a href="https://seong-eun12.github.io/thenurim-cheongnyangni/" target="_blank" rel="noopener">
-            레지던스 더누림 프리미엄원룸텔 청량리역점 ↗
-          </a>
-        </p>
+        함께 운영하는 지점: <a href="https://seong-eun12.github.io/megaspacesite/" target="_blank" rel="noopener">메가스페이스 회기점</a>
       </div>
     </div>
   </footer>
-
+  
   <!-- 플로팅 버튼 -->
   <div class="floating-btns">
-    <button type="button" class="fab call" onclick="openModal('callModal')">전화</button>
+    <button type="button" class="fab call" onclick="openModal('callModal')">☎ 전화 문의</button>
     <button type="button" class="fab kakao" onclick="openModal('kakaoModal')">카톡 문의</button>
   </div>
-
-  <!-- 전화 모달 -->
-  <div class="modal-backdrop" id="callModal" onclick="backdropClose(event, 'callModal')">
+  
+  <!-- 전화 팝업 -->
+  <div id="callModal" class="modal-backdrop" onclick="closeOnBackdrop(event, 'callModal')">
     <div class="modal-box">
-      <h3>전화 문의</h3>
-      <p>메가스페이스 회기점 입실 상담</p>
-      <a href="tel:07080658831" class="phone-big">070-8065-8831</a>
+      <h3>문의 전화</h3>
+      <p>언제든 편하게 문의해 주세요.</p>
+      <a href="tel:010-4951-1081" class="phone-big">010-4951-1081</a>
       <div class="modal-actions">
-        <a href="tel:07080658831">바로 전화 걸기</a>
+        <a href="tel:010-4951-1081" style="background:var(--brand); color:#fff; border-color:var(--brand);">전화 바로 걸기</a>
         <button type="button" onclick="closeModal('callModal')">닫기</button>
       </div>
     </div>
   </div>
-
-  <!-- 카톡 모달 -->
-  <div class="modal-backdrop" id="kakaoModal" onclick="backdropClose(event, 'kakaoModal')">
+  
+  <!-- 카톡 팝업 -->
+  <div id="kakaoModal" class="modal-backdrop" onclick="closeOnBackdrop(event, 'kakaoModal')">
     <div class="modal-box">
-      <h3>카카오톡 문의</h3>
-      <p>공식 채널로 실시간 상담을 받아보세요.</p>
+      <h3>고시원 카톡 문의</h3>
+      <p>카카오톡 채널을 통해서<br />궁금한 사항을 편하게 확인해 보세요!</p>
       <div class="modal-actions">
-        <a href="https://pf.kakao.com/_uFnhG" target="_blank" rel="noopener">카카오톡 채널 열기</a>
+        <a href="https://pf.kakao.com/_SfCQn" target="_blank" rel="noopener" style="background:var(--kakao); color:#191919; border-color:var(--kakao);">카톡 채널 바로가기</a>
         <button type="button" onclick="closeModal('kakaoModal')">닫기</button>
       </div>
     </div>
   </div>
-
-  <!-- 라이트박스 -->
-  <div class="modal-backdrop" id="lightboxModal" onclick="backdropClose(event, 'lightboxModal')">
-    <div class="lightbox-box">
-      <img id="lightboxImg" src="" alt="" />
-      <p id="lightboxCaption" style="margin-bottom:12px;"></p>
-      <button type="button" class="lightbox-close" onclick="closeModal('lightboxModal')">닫기</button>
-    </div>
-  </div>
-
   <script>
-    function openModal(id) {
-      document.getElementById(id).classList.add("open");
-    }
-    function closeModal(id) {
-      document.getElementById(id).classList.remove("open");
-    }
-    function backdropClose(event, id) {
+    // Formspree ENDPOINT
+    const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mwlbweve';
+
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+    function closeOnBackdrop(event, id) {
       if (event.target.id === id) closeModal(id);
     }
-    function openLightbox(src, caption) {
-      document.getElementById("lightboxImg").src = src;
-      document.getElementById("lightboxCaption").textContent = caption;
-      openModal("lightboxModal");
+
+    function toggleInquiryPanel(btn) {
+      const panel = document.getElementById('inquiryTogglePanel');
+      const label = document.getElementById('inquiryToggleLabel');
+      const isOpen = panel.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(isOpen));
+      label.textContent = isOpen ? '닫기 −' : '열기 +';
     }
 
-    const inquiryBtn = document.getElementById("inquiryToggleBtn");
-    const inquiryPanel = document.getElementById("inquiryPanel");
-    const inquiryLabel = document.getElementById("inquiryToggleLabel");
-    inquiryBtn.addEventListener("click", () => {
-      const isOpen = inquiryPanel.classList.toggle("is-open");
-      inquiryBtn.setAttribute("aria-expanded", String(isOpen));
-      inquiryLabel.textContent = isOpen ? "CLOSE −" : "OPEN +";
-    });
-
-    const inquiryForm = document.getElementById("inquiryForm");
-    const inquiryFeedback = document.getElementById("inquiryFeedback");
-    inquiryForm.addEventListener("submit", async (e) => {
+    async function submitDirectInquiry(e) {
       e.preventDefault();
-      inquiryFeedback.classList.remove("is-error");
-      inquiryFeedback.textContent = "전송 중입니다...";
-      const submitBtn = inquiryForm.querySelector(".inquiry-submit");
-      submitBtn.disabled = true;
-      try {
-        const res = await fetch(inquiryForm.action, {
-          method: "POST",
-          body: new FormData(inquiryForm),
-          headers: { Accept: "application/json" }
-        });
-        if (res.ok) {
-          inquiryFeedback.textContent = "입실 문의가 접수되었습니다. 빠르게 연락드리겠습니다.";
-          inquiryForm.reset();
-        } else {
-          inquiryFeedback.classList.add("is-error");
-          inquiryFeedback.textContent = "전송에 실패했습니다. 전화 또는 카카오톡으로 문의해 주세요.";
-        }
-      } catch {
-        inquiryFeedback.classList.add("is-error");
-        inquiryFeedback.textContent = "네트워크 오류가 발생했습니다. 잠시 후 다시 시도해 주세요.";
-      } finally {
-        submitBtn.disabled = false;
+      const form = e.target;
+      const btn = document.getElementById('inquirySubmitBtn');
+      const feedback = document.getElementById('inquiryFeedback');
+
+      if (FORMSPREE_ENDPOINT.includes('YOUR_FORM_ID')) {
+        feedback.className = 'inquiry-feedback is-error';
+        feedback.textContent = 'Formspree 엔드포인트 URL을 먼저 설정해 주세요.';
+        return;
       }
-    });
+
+      const payload = {
+        branch: '레지던스 더누림 청량리역점',
+        owner_phone: '010-4951-1081',
+        name: form.name.value.trim(),
+        phone: form.phone.value.trim(),
+        room_type: form.room_type.value,
+        move_in_date: form.move_in_date.value.trim() || '미정',
+        message: form.message.value.trim(),
+        _gotcha: form._gotcha.value
+      };
+
+      btn.disabled = true;
+      btn.textContent = '접수 중...';
+      feedback.className = 'inquiry-feedback';
+      feedback.textContent = '';
+
+      try {
+        const res = await fetch(FORMSPREE_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error('submit_failed');
+
+        form.reset();
+        feedback.textContent = '문의가 정상 접수되었습니다. 이메일 확인 후 빠르게 연락드리겠습니다.';
+      } catch (_) {
+        feedback.className = 'inquiry-feedback is-error';
+        feedback.textContent = '전송에 실패했습니다. 잠시 후 다시 시도하거나 010-4951-1081로 전화해 주세요.';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '바로 접수하기';
+      }
+    }
   </script>
+<!-- 라이트박스 모달 -->
+<div class="sr-lightbox" id="srLightbox" onclick="closeLightbox(event)">
+    <div class="sr-lightbox-inner">
+      <button type="button" class="sr-lightbox-close" aria-label="닫기" onclick="closeLightbox()">&times;</button>
+      <img id="srLightboxImg" src="" alt="">
+      <p id="srLightboxCaption"></p>
+    </div>
+  </div>
+  
+  <style>
+  .sr-lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(10, 9, 8, 0.88);
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  
+  .sr-lightbox.is-open {
+    display: flex;
+  }
+  
+  .sr-lightbox-inner {
+    position: relative;
+    max-width: 920px;
+    width: 100%;
+    background: #161514;
+    border: 1px solid rgba(184, 152, 92, 0.45);
+    padding: 16px;
+  }
+  
+  .sr-lightbox-inner img {
+    display: block;
+    width: 100%;
+    max-height: 78vh;
+    object-fit: contain;
+    background: #0f0e0d;
+  }
+  
+  .sr-lightbox-inner p {
+    margin: 12px 4px 2px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 18px;
+    color: #f6f2ea;
+    letter-spacing: 0.04em;
+  }
+  
+  .sr-lightbox-close {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid rgba(246, 242, 234, 0.3);
+    background: rgba(22, 21, 20, 0.85);
+    color: #f6f2ea;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  
+  .sr-lightbox-close:hover {
+    border-color: #b8985c;
+    color: #b8985c;
+  }
+  </style>
+  
+  <script>
+  function openLightbox(src, caption) {
+    const modal = document.getElementById('srLightbox');
+    const img = document.getElementById('srLightboxImg');
+    const cap = document.getElementById('srLightboxCaption');
+    if (!modal || !img) return;
+    img.src = src;
+    img.alt = caption || '';
+    if (cap) cap.textContent = caption || '';
+    modal.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+  
+  function closeLightbox(event) {
+    if (event && event.target && event.target.id !== 'srLightbox') return;
+    const modal = document.getElementById('srLightbox');
+    const img = document.getElementById('srLightboxImg');
+    if (!modal) return;
+    modal.classList.remove('is-open');
+    if (img) img.src = '';
+    document.body.style.overflow = '';
+  }
+  
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') {
+      const modal = document.getElementById('srLightbox');
+      if (modal && modal.classList.contains('is-open')) {
+        modal.classList.remove('is-open');
+        const img = document.getElementById('srLightboxImg');
+        if (img) img.src = '';
+        document.body.style.overflow = '';
+      }
+    }
+  });
+  </script>
+  
 </body>
 </html>
